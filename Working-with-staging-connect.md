@@ -17,7 +17,7 @@ following ways.
 ```
 aptible db:list
 ```
-    - Use the db url 
+    - Use the db url
 ```
 aptible db:url <db_name>
 ```
