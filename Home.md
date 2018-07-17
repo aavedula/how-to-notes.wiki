@@ -2,9 +2,9 @@
 
 [[My development environment]]
 
-[[Connect/Insight]]
+[[Setup Connect/Insight]]
 
-[[Guide]]
+[[Setup Guide]]
 
 # Software engineering processes
 
