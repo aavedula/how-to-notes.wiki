@@ -1,0 +1,10 @@
+### Miscellaneous rails console calls
+
+- Populations with ads assessments
+```
+MDSAssessment.where.not(member_id: nil).includes(:member).map{|m| m.member.population_id}
+```
+- Patients with mds assessments
+```
+MDSAssessment.where.not(member_id: nil).includes(:member).map{|m| m.member.patient_identity.last if m.member.population_id == "menorah-center-for-rehabilitation-and-nursing-care"}.compact.sort.reverse
+```
