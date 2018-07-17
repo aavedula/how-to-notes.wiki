@@ -15,5 +15,5 @@
 * [[Working with staging-connect]]
 * [[Looking at Sidekiq queues]]
 * [[Sftp'ing MDS files]]
-* [[Deploying to production:]]
+* [[Deploying to production]]
 
