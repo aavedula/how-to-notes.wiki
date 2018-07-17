@@ -10,6 +10,10 @@
 
 [[Merging branches into master]]
 
-[[Running applications]]
-
+**Running applications**
+* [[Running connect]]
+* [[Working with staging-connect]]
+* [[Looking at Sidekiq queues]]
+* [[Sftp'ing MDS files]]
+* [[Deploying to production:]]
 
