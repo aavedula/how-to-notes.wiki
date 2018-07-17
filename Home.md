@@ -1,4 +1,9 @@
-# Installation and setup
+## General technical info
+[[Ruby on Rails]]
+
+[[Our products]]
+
+## Installation and setup
 
 [[My development environment]]
 
@@ -6,7 +11,7 @@
 
 [[Setup Guide]]
 
-# Software engineering processes
+## Software engineering processes
 
 [[Merging branches into master]]
 
