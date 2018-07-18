@@ -1,5 +1,3 @@
-# Merging branches into master
-
 ## Commit messages
 
 ```
