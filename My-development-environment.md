@@ -43,11 +43,15 @@ export PS1="\[\033[32m\]\W\[\033[33m\]\$(parse_git_branch)\[\033[00m\]$ "
   - Add ssh key to github
 ```
 ssh-keygen
-brew install gpg
+```
+  - Add passphrase to ssh agent
+```
+ssh-add -K
 ```
 
 - Install RVM (https://rvm.io/rvm/install)
 ```
+brew install gpg
 \curl -L https://get.rvm.io | bash -s stable
 ```
 
