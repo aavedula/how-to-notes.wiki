@@ -1,7 +1,7 @@
 
 The branch in your current working directory is what is deployed to production.
 
-- Setup
+### Setup
 ```
 git remote add connect git@beta.aptible.com:careport-production/connect.git
 ```
@@ -20,7 +20,12 @@ pbcopy < ~/.ssh/id_rsa.pub
 ```
 Add here:  https://dashboard.aptible.com/settings/ssh
 
-- Deploy
+### Deploy
+  
+  - Login into aptible if necessary
+```
+aptible login
+```
   - Checkout master.  Ensure it has no local changes and that it matches
 the source in Github.
   - Pull from all repositories.
@@ -36,4 +41,8 @@ ask if it is alright to deploy.
   - When approved, deploy:
 ```
 bin/deploy connect master
+```
+  - Or deploy up to a commit
+```
+bin/deploy connect <hash>
 ```
