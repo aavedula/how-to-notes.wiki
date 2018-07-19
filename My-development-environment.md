@@ -15,7 +15,20 @@ pathogen install NerdTree
 ```
 
 - Set up Atom
-  - Download atom and install various packages
+  
+  Download atom and install various packages
+  * atom-beautify
+  * atom_packages
+  * busy-signal
+  * intentions
+  * language-elixir
+  * linter
+  * linter-rubocop
+  * linter-ruby
+  * linter-ui-default
+  * merge-conflicts
+  * trailing-spaces
+  * vim-mode-plus
 
 - Set up other development tools and environment
 ```
@@ -40,7 +53,8 @@ export PS1="\[\033[32m\]\W\[\033[33m\]\$(parse_git_branch)\[\033[00m\]$ "
 ```
 
 - Github
-  - Add ssh key to github
+  
+  Add ssh key to github
 ```
 ssh-keygen
 ```
