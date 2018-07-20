@@ -1,3 +1,5 @@
+### [[Back|Home]]
+
 ## Terminal
 - set profile to Homebrew and change font to Monaco 14
 
