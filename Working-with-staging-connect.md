@@ -15,9 +15,8 @@ aptible ssh --app=connect-staging
 aptible db:list
 aptible db:tunnel <latest staging db>
 ```
-- Add the data base information to `config/database.yml` using the url
-
-- Not sure what this is for:
+- Get the url
 ```
 aptible db:url <db_name>
 ```
+- Add the data base information to `config/database.yml` using the url
