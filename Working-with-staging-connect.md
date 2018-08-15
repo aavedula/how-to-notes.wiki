@@ -7,12 +7,17 @@ aptible ssh --app=connect-staging
 - Inside the shell, you can run `rails c` or `rake`, etc.
 
 ### Running a local rails server against the staging db
-- Make a connection to the staging db
-```
-aptible db:tunnel
-```
-- Add the data base information to `config/database.yml` using either db name or url
+
+
+
+- Find the url for the staging db
 ```
 aptible db:list
+aptible db:tunnel <latest staging db>
+```
+- Add the data base information to `config/database.yml` using the url
+
+- Not sure what this is for:
+```
 aptible db:url <db_name>
 ```
