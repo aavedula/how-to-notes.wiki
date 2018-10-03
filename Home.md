@@ -3,6 +3,12 @@
 
 [[Our products]]
 
+#### Frequently used:
+  - Add passphrase to ssh agent
+`
+ssh-add -K
+`
+
 ## Installation and setup
 
 [[My development environment]]
