@@ -17,12 +17,15 @@
 
 [[Deploying to production]]
 
-**Working with our applications**
-* [[Running connect]]
-* [[Working with staging-connect]]
-* [[Looking at Sidekiq queues]]
-* [[Sftp'ing MDS files]]
+## Working with our applications
 
+ [[Running connect]]
+
+ [[Working with staging-connect]]
+
+ [[Looking at Sidekiq queues]]
+
+ [[Sftp'ing MDS files]]
 
 ## Point Click Care
 [[Point Click Care]]
