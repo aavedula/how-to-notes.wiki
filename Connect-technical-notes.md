@@ -1,10 +1,12 @@
 [[Back|Home]]
 
-## Notes about Connect
+## Components
 
 [[Patient history]]
 
 [[Patient risk indicators]]
+
+## Miscellaneous
 
 [[MDS queries]]
 
