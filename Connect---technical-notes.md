@@ -4,4 +4,7 @@
 
 [[Patient history]]
 
+[[Patient risk indicators]]
+
 [[MDS queries]]
+
