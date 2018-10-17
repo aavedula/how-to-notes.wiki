@@ -1,7 +1,8 @@
 ## General technical info
-[[Ruby on Rails - Info and Snippets of code]]
 
-[[Our products]]
+[[Connect - technical notes]]
+
+[[Ruby on Rails - Info and Snippets of code]]
 
 #### Frequently used:
   - Add passphrase to ssh agent
