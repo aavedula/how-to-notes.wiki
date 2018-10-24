@@ -1,1 +1,1 @@
-[[Back|Connect technical notes]]
+[[Back|Connect - technical notes]]
