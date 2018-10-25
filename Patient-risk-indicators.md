@@ -6,7 +6,7 @@
 
 A patient is considered to be **at risk** if he/she meets certain criteria.  The first criterion to be implemented is whether or not the patient has been to an emergency department more than four times in the past year. 
 
-The patient's timeline page should contain a section to the right of the other patient info that should indicate whether or not a patient is at risk.  
+The patient's **timeline** page should contain a section to the right of the other patient info that should indicate whether or not a patient is at risk.  
 
 If the patient is at risk, there should be a red alert icon; a header in red text; a message describing the type of risk; and a box with a red background and border containing the icon, header, and message.
 
