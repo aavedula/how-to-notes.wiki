@@ -75,4 +75,4 @@ New specs were written for changes in the models and presenters.
 ### Specs
 * spec/system/patient_history_spec.rb
 
-Checks were added for the risk summary section.
+  Checks were added for the risk summary section.
