@@ -1,6 +1,6 @@
 [[Back|Connect - technical notes]]
 
-## Background
+# Background
 
 [[ Trello link | https://trello.com/c/V9mAI20Z ]]
 
@@ -14,7 +14,13 @@ If the patient is not at risk, there should be an alert icon and header in the s
 
 The feature involves both front end and back end changes.  The following describe the major components of the feature.
 
+# Implementation
+
+## Overall architecture
+
 ## Backend
+
+The following sections list some of the major changes that were made.  It is not a complete list of all files that changed.
 
 ### Data models
 * PatientRisks
