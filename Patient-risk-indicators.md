@@ -4,7 +4,7 @@
 
 [[ Trello link | https://trello.com/c/V9mAI20Z ]]
 
-A patient is considered to be *at risk* if he/she meets certain criteria.  The first criterion to be implemented is whether or not the patient has been to an emergency department more than four times in the past year. 
+A patient is considered to be **at risk** if he/she meets certain criteria.  The first criterion to be implemented is whether or not the patient has been to an emergency department more than four times in the past year. 
 
 The patient's timeline page should contain a section to the right of the other patient info that should indicate whether or not a patient is at risk.  
 
@@ -16,19 +16,19 @@ The feature involves both front end and back end changes.  The following describ
 
 ## Backend
 
-### New models
+### Data models
 * PatientRisks
 
-  A model that contains methods to calculate a patient's risk indicators.
+  A new model that contains methods to calculate a patient's risk indicators.
 
-* PatientRisksPresenter
-
-  A model that converts that PatientRisks data to a JSON format suitable to pass to the front end.
-
-### Additions to existing code
 * PatientHistory
 
   Instantiates the new PatientRisks method to access risks.
+
+### Presenters
+* PatientRisksPresenter
+
+  A model that converts that PatientRisks data to a JSON format suitable to pass to the front end.
 
 * PatientHistoryPresenter
 
@@ -40,7 +40,6 @@ New specs were written for changes in the models and presenters.
 ## Frontend
 
 ### Control
-
 * Control/Timeline.elm
 
   This file contains all the methods required to display the block.  The methods are prefixed by **riskSummary** and are similar to the methods prefixed with **patientInfo**.  Although a few new css classes were introduced, most of these methods use the existing **patient-info-** classes.
@@ -50,7 +49,6 @@ New specs were written for changes in the models and presenters.
   This contains text strings to be translated, including the header, the risk message, and message indicating the lack of risk indicators.
 
 ### Decoders
-
 * Data/PatientRisks.elm
 
   New decoder for the JSON data returned by the PatientRisksPresenter.
@@ -60,17 +58,15 @@ New specs were written for changes in the models and presenters.
   Calls the PatientRisks Decoder to decode risks.
 
 ### Assets
-
 * app/assets/stylesheets/views/_timeline.scss
 
   New classes to control the appearance of the alert icon, header, message, and box.
 
 * app/assets/elm/Icon.elm
 
-A new icon font was added for the alert icon.
+  A new icon font was added for the alert icon.  (Refer to the rails_common README for instructions.)
 
 ### Specs
-
 * spec/system/patient_history_spec.rb
 
 Checks were added for the risk summary section.
