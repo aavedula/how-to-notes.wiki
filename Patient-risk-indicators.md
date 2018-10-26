@@ -20,6 +20,8 @@ The feature involves both front end and back end changes.  The following describ
 
 [[Diagram of data flow|/images/Connect---technical-notes/PatientRisksFlow.png]]
 
+[[Diagram of data flow - pptx|/docs/Connect---technical-notes/PatientRisksFlow.pptx]]
+
 ## Backend
 
 The following sections list some of the major changes that were made.  It is not a complete list of all files that changed.
