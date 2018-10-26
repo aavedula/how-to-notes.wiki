@@ -18,7 +18,7 @@ The feature involves both front end and back end changes.  The following describ
 
 ## Overall architecture
 
-[[/images/Connect---technical-notes/PatientRisksFlow.png]]
+[[Diagram of data flow|/images/Connect---technical-notes/PatientRisksFlow.png]]
 
 ## Backend
 
