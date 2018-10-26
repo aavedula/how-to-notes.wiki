@@ -43,7 +43,8 @@ The following sections list some of the major changes that were made.  It is not
   Calls the PatientRisksPresenter#as_json to return the risks data.
 
 ### Specs
-  New specs were written for changes in the models and presenters.
+  
+New specs were written for changes in the models and presenters.
 
 ## Frontend
 
