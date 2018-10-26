@@ -18,11 +18,7 @@ The feature involves both front end and back end changes.  The following describ
 
 ## Overall architecture
 
-[[Patient risk indicators - data flow | https://allscriptshealthcare-my.sharepoint.com/:w:/g/personal/aruna_vedula_allscripts_com/EWDkFrzbukBMuFFcblRa45UBlhWiFweUU6Phd0McaPuNFw?e=R0SkGD]]
-
-[[New doc|https://allscriptshealthcare-my.sharepoint.com/:w:/r/personal/aruna_vedula_allscripts_com/Documents/Documents/Patient%20risks%20diagram.docx?d=wbc16e460badb4c40b8515c6e545ae395&csf=1&e=XphNeq]]
-
-[[png|/images/Connect---technical-notes/PatientRisksFlow.png]]
+[[/images/Connect---technical-notes/PatientRisksFlow.png]]
 
 ## Backend
 
