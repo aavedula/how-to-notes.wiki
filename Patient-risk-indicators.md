@@ -20,6 +20,9 @@ The feature involves both front end and back end changes.  The following describ
 
 [[Patient risk indicators - data flow | https://allscriptshealthcare-my.sharepoint.com/:w:/g/personal/aruna_vedula_allscripts_com/EWDkFrzbukBMuFFcblRa45UBlhWiFweUU6Phd0McaPuNFw?e=R0SkGD]]
 
+
+
+
 ## Backend
 
 The following sections list some of the major changes that were made.  It is not a complete list of all files that changed.
