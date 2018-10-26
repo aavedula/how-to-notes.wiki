@@ -22,7 +22,7 @@ The feature involves both front end and back end changes.  The following describ
 
 [[New doc|https://allscriptshealthcare-my.sharepoint.com/:w:/r/personal/aruna_vedula_allscripts_com/Documents/Documents/Patient%20risks%20diagram.docx?d=wbc16e460badb4c40b8515c6e545ae395&csf=1&e=XphNeq]]
 
-
+[[png|/images/Connect---technical-notes/PatientRisks.png]]
 
 ## Backend
 
