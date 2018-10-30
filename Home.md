@@ -4,11 +4,7 @@
 
 [[Ruby on Rails - Info and Snippets of code]]
 
-#### Frequently used:
-  - Add passphrase to ssh agent
-`
-ssh-add -K
-`
+***
 
 ## Installation and setup
 
@@ -18,11 +14,21 @@ ssh-add -K
 
 [[Setup Guide]]
 
+### Frequently used:
+  - Add passphrase to ssh agent
+`
+ssh-add -K
+`
+
+***
+
 ## Software engineering processes
 
 [[Merging branches into master]]
 
 [[Deploying to production]]
+
+***
 
 ## Working with our applications
 
@@ -33,6 +39,8 @@ ssh-add -K
  [[Looking at Sidekiq queues]]
 
  [[Sftp'ing MDS files]]
+
+***
 
 ## Point Click Care
 [[Point Click Care]]
