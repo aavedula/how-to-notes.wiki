@@ -1,12 +1,13 @@
+[[Back | https://github.com/aavedula/how-to-notes/wiki#software-engineering-processes ]]
+
 ## Commit messages
 
 ```
-Present-tense summary under 50 characters
+Present-tense summary, 72 characters or less
+https://trello.com/c/abc123
 
-* More information about commit (under 72 characters).
-* More information about commit (under 72 characters).
-
-http://project.management-system.com/ticket/123
+* More information about commit (<= 72 characters).
+* More information about commit (<= 72 characters).
 ```
 
 ## Squash
