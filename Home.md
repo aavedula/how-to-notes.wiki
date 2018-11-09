@@ -1,5 +1,7 @@
 ## General technical info
 
+Test
+
 [[Connect - technical notes]]
 
 [[Ruby on Rails - Info and Snippets of code]]
