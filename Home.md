@@ -4,6 +4,8 @@
 
 [[Ruby on Rails - Info and Snippets of code]]
 
+[[Looking things up - examples]]
+
 ***
 
 ## Installation and setup
