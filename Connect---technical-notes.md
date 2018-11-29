@@ -6,6 +6,8 @@
 
 [[Patient risk indicators]]
 
+[[Text alerts]]
+
 ## Miscellaneous
 
 [[MDS queries]]
