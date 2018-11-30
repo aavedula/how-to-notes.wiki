@@ -1,6 +1,6 @@
 ## General technical info
 
-[[test]
+[[test]]
 
 [[Connect - technical notes]]
 
