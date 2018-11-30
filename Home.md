@@ -1,5 +1,7 @@
 ## General technical info
 
+[[https://github.com/aavedula/how-to-notes/blob/master/images/ShortUrls.png|alt=ShortUrls]]
+
 [[Connect - technical notes]]
 
 [[Ruby on Rails - Info and Snippets of code]]
