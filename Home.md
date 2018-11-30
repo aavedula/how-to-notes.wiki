@@ -1,6 +1,6 @@
 ## General technical info
 
-[[https://github.com/aavedula/how-to-notes/blob/master/images/ShortUrls.png|alt=ShortUrls]]
+[[test]
 
 [[Connect - technical notes]]
 
