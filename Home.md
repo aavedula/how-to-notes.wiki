@@ -6,8 +6,6 @@
 
 [[Looking things up - examples]]
 
-[[Miscellaneous]]
-
 ***
 
 ## Installation and setup
@@ -18,11 +16,16 @@
 
 [[Setup Guide]]
 
-### Frequently used:
+## Frequently used:
   - Add passphrase to ssh agent
+
 `
 ssh-add -K
 `
+
+- Strip trailing spaces in VI
+
+`:%s/ \+$//`
 
 ***
 
