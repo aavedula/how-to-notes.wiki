@@ -6,6 +6,8 @@
 
 [[Looking things up - examples]]
 
+[[Miscellaneous]]
+
 ***
 
 ## Installation and setup
