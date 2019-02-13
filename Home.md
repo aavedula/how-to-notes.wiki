@@ -17,15 +17,11 @@
 [[Setup Guide]]
 
 ## Frequently used:
-  - Add passphrase to ssh agent
+  - Add passphrase to ssh agent `ssh-add -K`
 
-`
-ssh-add -K
-`
+  - Strip trailing spaces in VI. `:%s/ \+$//`
 
-- Strip trailing spaces in VI
-
-`:%s/ \+$//`
+  - Pretty print json:  `puts JSON.pretty_generate(JSON.parse(a.body))`
 
 ***
 
