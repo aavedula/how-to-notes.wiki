@@ -20,3 +20,12 @@ aptible db:tunnel <latest staging db>
 aptible db:url <db_name>
 ```
 - Add the data base information to `config/database.yml` using the url
+
+### Killing long queries
+List the currently running queries and their associated PID (the first column)
+ 
+```bundle exec rails pg:active_queries```
+
+Stop the query 
+
+```bundle exec rails pg:kill_pids[12345]```
