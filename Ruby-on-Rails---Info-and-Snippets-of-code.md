@@ -1,6 +1,6 @@
 [[Back|Home]]
 
-## Sidekiq Worker classes
+## [[ Sidekiq Worker classes ]]
 
 In addition, I wanted to highlight a few things about the Sidekiq Worker
 classes. These classes are specifically intended for use when we want to
