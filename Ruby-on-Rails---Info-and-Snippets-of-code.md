@@ -1,7 +1,6 @@
 [[Back|Home]]
 
+### [[ Subqueries and using an 'or' ]]
 ### [[ Sidekiq Worker classes ]]
-
 ### [[ SQL snippets ]]
 
-### [[ Subqueries and using an 'or' ]]
