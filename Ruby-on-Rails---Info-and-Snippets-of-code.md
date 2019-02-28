@@ -14,7 +14,7 @@ job, rather than running it directly. Later when sidekiq processes the job,
 it will call the perform method, but you should almost never (with the
 possible exception of in test code) run the perform method manually.
 
-## SQL snippets
+## [[ SQL snippets ]]
 
 This one allows you to match any element in an array.  
 ```
