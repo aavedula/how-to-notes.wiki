@@ -32,3 +32,5 @@ AND loas.start_event_id <> ANY('{#{event_ids}}'::int[])
     
     HrcpEdVisit.loa.find_by_sql(sql_query)
 ```
+
+[[ Subqueries and using an 'or' ]]
