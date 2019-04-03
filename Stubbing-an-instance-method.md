@@ -1,3 +1,5 @@
+[[Back | Ruby on Rails - Info and Snippets of code]]  
+
           allow(Insight::DownloadCSVController).
             to receive(:new).and_return(controller)
           allow(controller).
