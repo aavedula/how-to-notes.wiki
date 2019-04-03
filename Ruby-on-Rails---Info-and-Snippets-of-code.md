@@ -5,6 +5,6 @@
 
 * [[ Sidekiq Worker classes ]]
 
-
 * [[ SQL snippets ]]
 
+* [[Stubbing an instance method]]
