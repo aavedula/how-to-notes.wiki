@@ -6,7 +6,9 @@
 
 1 Query, Loads populations, returns Member records
 
-### Includes association (2 Queries, Loads populations, returns Members)
+[[ Includes association ]]
+
+2 Queries, Loads populations, returns Member records
 
 [[ Back | Joins, includes, preloads, etc. ]]
 
