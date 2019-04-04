@@ -4,16 +4,16 @@
 
 [[ Includes and references association ]]
 
-1 Query, Loads populations, returns Member records
+* 1 Query, Loads populations, returns Member records
 
 [[ Includes association ]]
 
-2 Queries, Loads populations, returns Member records
+* 2 Queries, Loads populations, returns Member records
 
 [[ Includes association and references table ]]
 
-2 Queries, Loads populations, returns Members
+* 2 Queries, Loads populations, returns Members
 
 [[ References table with no includes ]]
 
-1 Query, returns Members, no populations
+* 1 Query, returns Members, no populations
