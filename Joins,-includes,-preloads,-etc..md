@@ -1,3 +1,5 @@
+[[ Back | Joins, includes, preloads, etc. ]]
+
 ## Includes (Eager loading)
 
 [[ Includes and references association ]]
@@ -7,8 +9,6 @@
 [[ Includes association ]]
 
 2 Queries, Loads populations, returns Member records
-
-[[ Back | Joins, includes, preloads, etc. ]]
 
 [[ Includes association and references table ]]
 
