@@ -26,4 +26,4 @@
 * 1 Query, returns Members, no populations
 
 [[ Joins with preload ]]
-* 2 Queries, loads populations, returns Members
+* 2 Queries, Loads populations, returns Members
