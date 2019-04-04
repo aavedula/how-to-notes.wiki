@@ -8,3 +8,5 @@
 * [[ SQL snippets ]]
 
 * [[Stubbing an instance method]]
+
+* [[Joins, includes, preloads, etc.]]
