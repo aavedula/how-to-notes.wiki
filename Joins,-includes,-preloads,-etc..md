@@ -17,3 +17,11 @@
 [[ References table with no includes ]]
 
 * 1 Query, returns Members, no populations
+
+[[ Back | Joins, includes, preloads, etc. ]]
+
+## Joins (Lazy loading)
+
+[[ Joins ]]
+* 1 Query, returns Members, no populations
+
