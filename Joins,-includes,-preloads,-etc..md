@@ -14,19 +14,6 @@
 
 2 Queries, Loads populations, returns Members
 
+[[ References table with no includes ]]
 
-
-### References table with no includes (1 Query, returns Members, no populations)
-
-* Rails command
-```
-  Member.references(:population)
-```
-* SQL query
-```
-  Member Load (0.4ms)
-    SELECT "members".* FROM "members"
-```
-* Return value
-
-  Member records
+1 Query, returns Members, no populations
