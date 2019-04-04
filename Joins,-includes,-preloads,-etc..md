@@ -1,4 +1,4 @@
-[[ Back | Joins, includes, preloads, etc. ]]
+[[Back | Ruby on Rails - Info and Snippets of code]]
 
 ## Includes (Eager loading)
 
