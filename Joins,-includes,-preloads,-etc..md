@@ -27,3 +27,6 @@
 
 [[ Joins with preload ]]
 * 2 Queries, Loads populations, returns Members
+
+[[ Preload only ]]
+* 2 Independent queries (no join), Loads populations, returns Members
