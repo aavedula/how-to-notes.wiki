@@ -8,7 +8,7 @@
     where("populations.kind = 2")
 ```
 
-### SQL query:
+### SQL query
 ```
   SQL (0.6ms)
   SELECT "members"."id" AS t0_r0,
