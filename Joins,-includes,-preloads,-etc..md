@@ -57,3 +57,5 @@
 ```
    Member.preload(:population).where(populations: { kind: 2 } ).first
 ```
+* Returns an error
+
