@@ -61,7 +61,7 @@
 ```
 * 2 Queries, Loads populations, returns Member objects
 
-[[ Select from table and association ]]
+[[ Select from table ]]
 
 [[ Pluck from table ]]
 
