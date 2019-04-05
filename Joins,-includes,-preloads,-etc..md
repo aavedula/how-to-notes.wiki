@@ -69,6 +69,8 @@
     where(populations: { kind: 2 } ).
     select(:population_id)
 ```
+* Returns an array of some objects containing the selected fields
+
 [[ Pluck from table ]]
 ```
   Member.
@@ -77,4 +79,6 @@
     where(populations: { kind: 2 } ).
     pluck(:population_id)
 ```
+* Returns an array of values.
+
 [[ Pluck from table and association ]]
