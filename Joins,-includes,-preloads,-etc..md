@@ -70,5 +70,11 @@
     select(:population_id)
 ```
 [[ Pluck from table ]]
-
+```
+  Member.
+    preload(:population).
+    joins(:population).
+    where(populations: { kind: 2 } ).
+    pluck(:population_id)
+```
 [[ Pluck from table and association ]]
