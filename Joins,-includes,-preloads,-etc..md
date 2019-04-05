@@ -51,11 +51,11 @@
 ```
 * Returns an error
 
-## Preload with joins - other examples
+## Preload with joins - other examples with select, pluck, where
 [[ Back | Joins, includes, preloads, etc. ]]
 
 
-[[ Joins with preload ]]
+[[ Preload with joins ]]
 ```
   Member.joins(:population).preload(:population)
 ```
