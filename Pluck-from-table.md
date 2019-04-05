@@ -1,6 +1,6 @@
 [[ Back | Joins, includes, preloads, etc. ]]
 
-### Rail command
+### Rails command
 ```
   Member.
     preload(:population).
