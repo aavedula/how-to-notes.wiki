@@ -3,19 +3,30 @@
 ## Includes (Eager loading)
 
 [[ Includes and references association ]]
-
-* 1 Query, Loads populations, returns Member records
+```
+  Member.
+    includes(:population).
+    references(:population).
+    where("populations.kind = 2")
+```
+-  1 Query, Loads populations, returns Member objects
 
 [[ Includes association ]]
-
-* 2 Queries, Loads populations, returns Member records
+```
+  Member.includes(:population)
+```
+* 2 Queries, Loads populations, returns Member objects
 
 [[ Includes association and references table ]]
-
-* 2 Queries, Loads populations, returns Members
+```
+  Member.includes(:population).references(:members)
+```
+* 2 Queries, Loads populations, returns Member objects
 
 [[ References table with no includes ]]
-
+```
+  Member.references(:population)
+```
 * 1 Query, returns Members, no populations
 
 [[ Back | Joins, includes, preloads, etc. ]]
@@ -23,12 +34,21 @@
 ## Joins (Lazy loading)
 
 [[ Joins ]]
-* 1 Query, returns Members, no populations
+```
+  Member.joins(:population)
+```
+* 1 Query, returns Member objects, no populations
 
 ## Preload
 
 [[ Joins with preload ]]
-* 2 Queries, Loads populations, returns Members
+```
+  Member.joins(:population).preload(:population)
+```
+* 2 Queries, Loads populations, returns Member objects
 
 [[ Preload only ]]
-* 2 Independent queries (no join), Loads populations, returns Members
+```
+  Member.preload(:population)
+```
+* 2 Independent queries (no join). Loads populations, returns Member objects
