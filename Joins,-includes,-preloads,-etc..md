@@ -63,4 +63,4 @@
 
 [[ Select from table and association ]]
 
-[[ Pluck from table and association ]]
+[[ Pluck from table ]]
