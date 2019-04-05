@@ -62,7 +62,13 @@
 * 2 Queries, Loads populations, returns Member objects
 
 [[ Select from table ]]
-
+```
+  Member.
+    preload(:population).
+    joins(:population).
+    where(populations: { kind: 2 } ).
+    select(:population_id)
+```
 [[ Pluck from table ]]
 
 [[ Pluck from table and association ]]
