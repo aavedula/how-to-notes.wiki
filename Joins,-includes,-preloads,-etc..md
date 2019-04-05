@@ -29,8 +29,6 @@
 ```
 * 1 Query, returns Members, no populations
 
-[[ Back | Joins, includes, preloads, etc. ]]
-
 ## Joins (Lazy loading)
 
 [[ Joins ]]
@@ -52,3 +50,10 @@
   Member.preload(:population)
 ```
 * 2 Independent queries (no join). Loads populations, returns Member objects
+
+[[ Back | Joins, includes, preloads, etc. ]]
+
+[[ Preload only with where in an associated table ]]
+```
+   Member.preload(:population).where(populations: { kind: 2 } ).first
+```
