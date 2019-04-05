@@ -9,4 +9,6 @@
 
 * [[Stubbing an instance method]]
 
+* [[ db/schema.rb is out-of-sync ]]
+
 * [[Joins, includes, preloads, etc.]]
