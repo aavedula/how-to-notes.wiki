@@ -80,5 +80,6 @@
     pluck(:population_id)
 ```
 * Returns an array of values.
+* Eagerly loads data
 
 [[ Pluck from table and association ]]
