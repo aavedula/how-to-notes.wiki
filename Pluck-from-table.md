@@ -16,17 +16,14 @@
   INNER JOIN "populations"
   ON "populations"."id" = "members"."population_id"
   WHERE "populations"."kind" = $1 
-
- [["kind", 2]]
- ["B000CDC7O2",
-  "B000CDC7O2",
-  "B0000VG5MG",
-  "B000A70EOU",
-  "B000A70EOU",
-  "B00067Q8TY",
-  "B000Q71WNG",
-  "B000NKUUKW",
-  "B000NKUUKW",
-  "B000662QI2"]
 ```
 ### Return value
+
+Returns an array of values.
+
+```
+ [["kind", 2]]
+ ["B000CDC7O2",
+  ...
+  "B000662QI2"]
+```
