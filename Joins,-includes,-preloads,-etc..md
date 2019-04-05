@@ -51,7 +51,7 @@
 ```
 * Returns an error
 
-## Preload with joins - other examples with select, pluck, where
+## Preload with joins - with select, pluck, and where
 [[ Back | Joins, includes, preloads, etc. ]]
 
 
@@ -60,3 +60,7 @@
   Member.joins(:population).preload(:population)
 ```
 * 2 Queries, Loads populations, returns Member objects
+
+[[ Select from table and association ]]
+
+[[ Pluck from table and association ]]
