@@ -37,13 +37,7 @@
 ```
 * 1 Query, returns Member objects, no populations
 
-## Preload
-
-[[ Joins with preload ]]
-```
-  Member.joins(:population).preload(:population)
-```
-* 2 Queries, Loads populations, returns Member objects
+## Preload only
 
 [[ Preload only ]]
 ```
@@ -51,11 +45,18 @@
 ```
 * 2 Independent queries (no join). Loads populations, returns Member objects
 
-[[ Back | Joins, includes, preloads, etc. ]]
-
 [[ Preload only with where in an associated table ]]
 ```
    Member.preload(:population).where(populations: { kind: 2 } ).first
 ```
 * Returns an error
 
+## Preload with joins - other examples
+[[ Back | Joins, includes, preloads, etc. ]]
+
+
+[[ Joins with preload ]]
+```
+  Member.joins(:population).preload(:population)
+```
+* 2 Queries, Loads populations, returns Member objects
