@@ -12,3 +12,5 @@
 * [[ db/schema.rb is out-of-sync ]]
 
 * [[Joins, includes, preloads, etc.]]
+
+* [[Creating a survey locally]]
