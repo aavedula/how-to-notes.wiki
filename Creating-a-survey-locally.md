@@ -15,3 +15,5 @@ Then use the above id in the following URLs:
 and 
 
 ```connect/survey_response_sets/<id>/edit```
+
+NOTE:  If you change the survey, you must restart the server.
