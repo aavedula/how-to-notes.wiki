@@ -8,3 +8,12 @@ bin/deploy connect-integration-test-2 add_sponsor_health_alliance_plan --force
 aptible ssh --app=connect-integration-test-2
 
 ```
+
+### Importing a CSV file
+```
+bundle exec rails csv:roster_memberships_report[health-alliance-plan]
+```
+
+``` 
+integration_name="health-alliance-plan-roster" from_archive="NO" bundle exec rails csv:import_adts
+```
