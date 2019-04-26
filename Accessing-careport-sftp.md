@@ -13,4 +13,6 @@ aptible db:tunnel careport-sftp
 
 ### With sftp
 
-```sftp sftp://aptible:_7nlHsFdNIUJJSxaxpTY1WT1aQCY9Xms@localhost.aptible.in:64990```
+```
+sftp sftp://aptible:_7nlHsFdNIUJJSxaxpTY1WT1aQCY9Xms@localhost.aptible.in:64990
+```
