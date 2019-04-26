@@ -31,6 +31,8 @@
 
 [[Deploying to production]]
 
+[[Using the integration test environments]]
+
 ***
 
 ## Working with our applications
