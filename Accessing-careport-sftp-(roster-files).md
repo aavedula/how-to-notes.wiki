@@ -1,6 +1,5 @@
 [[Back | Home]]
 
-## Accessing careport-sftp
 ```
 aptible db:tunnel careport-sftp
 
