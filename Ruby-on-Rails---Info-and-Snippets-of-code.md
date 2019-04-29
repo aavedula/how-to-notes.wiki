@@ -16,5 +16,3 @@
 * [[Creating a survey locally]]
 
 * [[Adding lines with sed]]
-
-* [[Accessing careport sftp]]
