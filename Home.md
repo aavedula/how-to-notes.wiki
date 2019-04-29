@@ -31,7 +31,7 @@
 
 [[Deploying to production]]
 
-[[Using the integration test environments]]
+[[Deploying to integration test environments]]
 
 ***
 
@@ -46,6 +46,8 @@
  [[Sftp'ing MDS files]]
 
  [[Copying Production DB to Staging]]
+
+ [[Testing new integrations]]
 
 ***
 
