@@ -1,5 +1,6 @@
 [[Back | Home]]
 
+### Deploying and logging in
 ```
 git remote add connect-integration-test-2 git@beta.aptible.com:integration-test/connect-integration-test-2.git
 
@@ -22,6 +23,13 @@ sftp sftp://aptible:_7nlHsFdNIUJJSxaxpTY1WT1aQCY9Xms@localhost.aptible.in:64990
 bundle exec rails csv:roster_memberships_report[health-alliance-plan]
 ```
 
+**With a rake task**
+
 ``` 
 integration_name="health-alliance-plan-roster" from_archive="NO" bundle exec rails csv:import_adts
+```
+
+**From the console**
+```
+AdtRemoteImportWorker.new.perform('health-alliance-plan-roster', false, 1)
 ```
