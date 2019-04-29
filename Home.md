@@ -47,8 +47,6 @@
 
  [[Copying Production DB to Staging]]
 
- [[Accessing careport sftp (roster files)]]
-
 ***
 
 ## Point Click Care
