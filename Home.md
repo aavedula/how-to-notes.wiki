@@ -8,6 +8,12 @@
 
 ***
 
+Trouble-shooting
+
+[[ When your Adts don't get assigned in a test environment ]]
+
+***
+
 ## Installation and setup
 
 [[My development environment]]
