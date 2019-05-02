@@ -8,9 +8,11 @@
 
 ***
 
-Trouble-shooting
+## Trouble-shooting
 
 [[ When your Adts don't get assigned in a test environment ]]
+
+[[ When your query hangs ]]
 
 ***
 
