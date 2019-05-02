@@ -8,6 +8,8 @@
 
 [[Text alerts]]
 
+[[Integrations]]
+
 ## Miscellaneous
 
 [[MDS queries]]
